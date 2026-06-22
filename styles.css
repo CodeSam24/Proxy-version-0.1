@@ -1,0 +1,65 @@
+/* 1. Global Reset & Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Makes layout sizing much easier to manage */
+}
+
+body {
+    background-color: #090a0f; /* Deep dark background from your mockup */
+    color: #ffffff;            /* Global text color is white */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; /* Clean modern font style */
+    line-height: 1.6;
+    overflow-x: hidden;        /* Prevents horizontal breaking/scrolling layout bugs */
+}
+
+/* 2. Global Component Utility Classes */
+.accent-text {
+    color: #2ecc71; /* Neon mint green signature accent color */
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* 3. Navigation Bar Layout */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Pushes logo to the left, buttons to the right */
+    align-items: center;            /* Vertically centers links and buttons */
+    padding: 20px 40px;             /* Gives the header some breathing room */
+    background-color: rgba(9, 10, 15, 0.95); /* Matches background with a slight opacity */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Horizontal alignment for the actual links */
+.nav-links {
+    display: flex;
+    gap: 30px;                      /* Even spacing between each navigation link */
+}
+
+/* Cleaning up the link text colors */
+.nav-links a {
+    color: #8a8f98;                 /* Muted gray text color */
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+/* Hover state for links */
+.nav-links a:hover {
+    color: #ffffff;                 /* Changes to white when hovered */
+}
+
+/* Horizontal alignment for the login/started buttons */
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+}
